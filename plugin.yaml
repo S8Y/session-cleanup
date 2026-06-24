@@ -1,0 +1,8 @@
+name: session-cleanup
+version: 1.0.0
+description: >
+  Automatically clears session history of non-active sessions on restart.
+  Every time a new session starts, completed (ended) sessions are pruned
+  from state.db and cleanup stats are logged.
+provides_hooks:
+  - on_session_start
